@@ -15,5 +15,23 @@
         "categoria":"Tecnologia",
         "ano":"2023",
         "quantidade":"5"
+    },
+    "livroExistente": {
+        "titulo":"Código Limpo",
+        "autor":"Robert C. Martin",
+        "ISBN":"9788576082675",
+        "categoria":"Tecnologia",
+        "ano":"2009",
+        "quantidade":"1",
+        "condicao":"good"
+    },
+    "romance": {
+        "titulo":"Orgulho e Preconceito - Cadastro Cypress",
+        "autor":"Jane Austen",
+        "ISBN":"9780000002026",
+        "categoria":"Romance",
+        "ano":"2020",
+        "quantidade":"2",
+        "condicao":"good"
     }
 }
